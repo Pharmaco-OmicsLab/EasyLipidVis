@@ -2,7 +2,7 @@
 
 [![Open the web app](https://img.shields.io/badge/Web_app-Open_EasyLipidVis-2563EB)](https://pharmaco-omicslab.shinyapps.io/EasyLipidVis/)
 [![Built with R Shiny](https://img.shields.io/badge/Framework-R_Shiny-276DC3)](https://shiny.posit.co/r/)
-[![Download the transcriptomics data](https://img.shields.io/badge/Transcriptomics_data-XLSX-217346)](data/Lipid-Related_Transcriptomics_Data.xlsx)
+[![Heatmaps with ComplexHeatmap](https://img.shields.io/badge/Visualization-ComplexHeatmap-6D28D9)](https://bioconductor.org/packages/ComplexHeatmap)
 
 **An R Shiny application for exploring lipidomics and lipid-related transcriptomics in a rat nephrotoxicity study.**
 
