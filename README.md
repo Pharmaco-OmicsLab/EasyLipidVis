@@ -25,6 +25,7 @@
   - [Transcriptomics CSV pair](#transcriptomics-csv-pair)
 - [Interpreting and reproducing a heatmap](#interpreting-and-reproducing-a-heatmap)
 - [Citation](#citation)
+- [References](#references)
 - [Affiliations and contact](#affiliations-and-contact)
 
 ## About
@@ -80,8 +81,11 @@ The same [transcriptomics workbook](data/Lipid-Related_Transcriptomics_Data.xlsx
 | Normalized transcriptomics expression by tissue and drug | [Expression CSVs](data/lipid_related_pathway/3_normalized_data) |
 | Adjusted P-values by tissue and drug | [Differential expression analysis](data/lipid_related_pathway/2_limma_result) |
 | Gene-to-pathway annotations | [Pathway reference files](data/lipid_related_pathway/1_gene_ID) |
+| Lipid indices and associated genes and proteins | [LipidOne lipid index workbook](data/lipid_related_pathway/1_gene_ID/260626_LipidOne_Lipid_index.xlsx) |
 | Built-in lipidomics data | [Two-group data](data/two_group) and [multiple-group data](data/multiple_group) |
 | Upload format examples | [Lipidomics CSV](data/lipidomics_format_example_data.csv) and [transcriptomics ZIP](data/lipid_related_pathway_format_example_data.zip) |
+
+The lipid-related genes and corresponding proteins/enzymes associated with the lipid indices were acquired from [LipidOne 2.4](https://lipidone.eu/) [[1]](#ref-1).
 
 ### Built-in datasets
 
@@ -190,6 +194,11 @@ If you use EasyLipidVis in your research, cite the software:
   url     = {https://github.com/Pharmaco-OmicsLab/EasyLipidVis}
 }
 ```
+
+## References
+
+<a name="ref-1"></a>
+**[1]** Alabed HBR, Frongia Mancini D, Pergola M, Romani L, Martino S, Koulman A, Pellegrino RM. [Functional lipid analysis via index-based lipidomics profile: a new computational module in LipidOne](https://academic.oup.com/bioinformatics/article/42/3/btag090/8502570). *Bioinformatics*. 2026, 42(3), btag090. DOI `10.1093/bioinformatics/btag090`.
 
 ## Affiliations and contact
 
